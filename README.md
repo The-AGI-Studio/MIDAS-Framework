@@ -11,7 +11,7 @@ It does not replace your coding agent, connect accounts, read secrets, or make t
 Requires Git and Node.js 20.12 or newer. Use the pinned alpha tag because `main` carries unreleased work.
 
 ```bash
-git clone --branch v0.1.0-alpha.0 https://github.com/shrishmanglik/MIDAS-Framework.git
+git clone --branch v0.1.0-alpha.0 https://github.com/The-AGI-Studio/MIDAS-Framework.git
 cd MIDAS-Framework
 npm test
 node ./bin/midas.mjs doctor
@@ -22,7 +22,7 @@ node ./bin/midas.mjs next --directory ../my-project
 Or install that same pinned tag into an existing project:
 
 ```bash
-npm install --save-dev github:shrishmanglik/MIDAS-Framework#v0.1.0-alpha.0
+npm install --save-dev github:The-AGI-Studio/MIDAS-Framework#v0.1.0-alpha.0
 npx midas doctor
 npx midas install --directory . --modules core,software-dev,qa --tools claude-code,codex --yes
 npx midas next --directory .
@@ -255,6 +255,12 @@ MIDAS outscored the pinned local BMAD checkout on this private local executable 
 ```
 
 It does not prove that MIDAS is globally better than BMAD, more adopted, more complete, stronger on public benchmarks, or better for every planning workflow.
+
+## How this was built
+
+MIDAS Framework is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents (Claude Code and OpenAI Codex) working from written specifications. Our practice is that a separate agent session, not the one that wrote a change, reviews it before it is merged. Shrish Manglik sets the direction and is accountable for what ships.
+
+This is a statement about method, not about quality. The tests in this repository are the record of what works.
 
 ## Release Posture
 
