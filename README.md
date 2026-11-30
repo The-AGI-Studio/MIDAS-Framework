@@ -258,9 +258,9 @@ It does not prove that MIDAS is globally better than BMAD, more adopted, more co
 
 ## How this was built
 
-MIDAS Framework is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents (Claude Code and OpenAI Codex) working from written specifications. Shrish Manglik sets the direction and is accountable for what ships.
+MIDAS Framework is built by The AGI Studio, a one-person software company in Toronto. The code is written with AI coding agents, including Claude Code and OpenAI Codex. Shrish Manglik sets the direction and is accountable for what ships.
 
-This is a statement about method, not about quality. The tests in this repository are the record of what works.
+This is a statement about method, not about quality. The tests in this repository show what has been checked; a passing run does not mean there are no known defects.
 
 ## Release Posture
 
